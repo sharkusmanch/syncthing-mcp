@@ -582,7 +582,7 @@ async def write_operation(
             offered_by = before[key].get("offeredBy", {})
             if args["device"] not in offered_by:
                 raise PublicError("pending_offer_missing", "No matching offering device exists.")
-        query = {key: args[key] for key in ("device", "folder") if key in args}
+        query: dict[str, Any] = {key: args[key] for key in ("device", "folder") if key in args}
         succeeded, _, error = await mutate(client, "DELETE", collection, params=query)
         verified = None
         try:
