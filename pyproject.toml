@@ -6,7 +6,7 @@ readme = "README.md"
 license = "MIT"
 requires-python = ">=3.12"
 authors = [{name = "sharkusmanch"}]
-dependencies = ["mcp>=2.3.0,<3", "httpx>=0.28.1,<0.29", "pydantic>=2.13.5,<3", "uvicorn>=0.54.0,<0.55", "bcrypt>=5,<6"]
+dependencies = ["mcp>=2.3.0,<3", "httpx>=0.28.1,<0.29", "pydantic>=2.13.5,<3", "uvicorn>=0.57,<0.58", "bcrypt>=5,<6"]
 
 [project.scripts]
 syncthing-mcp = "syncthing_mcp.server:main"
